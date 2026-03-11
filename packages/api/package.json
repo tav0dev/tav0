@@ -1,0 +1,29 @@
+{
+  "name": "@tav0/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@tav0/auth": "workspace:*",
+    "@tav0/db": "workspace:*",
+    "@tav0/env": "workspace:*",
+    "@trpc/client": "catalog:",
+    "@trpc/server": "catalog:",
+    "@types/pg": "^8.16.0",
+    "dotenv": "catalog:",
+    "drizzle-orm": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@tav0/config": "workspace:*",
+    "hono": "catalog:",
+    "typescript": "^5"
+  }
+}

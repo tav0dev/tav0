@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "scheme": "tav0",
+    "userInterfaceStyle": "automatic",
+    "orientation": "default",
+    "web": {
+      "bundler": "metro"
+    },
+    "name": "tav0",
+    "slug": "tav0",
+    "plugins": ["expo-font"],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
